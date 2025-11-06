@@ -1,0 +1,18 @@
+Credits
+
+Libraries
+- Streamlit
+- PyTorch, MONAI
+- Hugging Face Transformers, Datasets, Tokenizers
+- Captum (Integrated Gradients)
+- scikit-learn, NumPy, pandas
+- nibabel, pydicom
+
+Data
+- ADReSS Challenge (2020/2021)
+- DementiaBank Pitt Corpus (access-controlled)
+- OASIS/IXI MRI datasets
+
+Other
+- Wokwi for Arduino simulation
+- ReportLab for optional PDF export

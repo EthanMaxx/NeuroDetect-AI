@@ -1,0 +1,2 @@
+model_dir: models_registry/text/NeuroDetectText-v1
+max_length: 256

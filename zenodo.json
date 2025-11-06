@@ -1,0 +1,19 @@
+{
+  "title": "NeuroDetect-AI: Multimodal Explainable Dementia Screening",
+  "upload_type": "software",
+  "description": "Research prototype for explainable dementia risk screening using text, MRI, and live vitals.",
+  "creators": [
+    { "name": "Mrityunjay", "affiliation": "Acharya Narendra Dev College, University of Delhi" }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "AI",
+    "Healthcare",
+    "ExplainableAI",
+    "MRI",
+    "Transformer",
+    "Streamlit",
+    "HuggingFace"
+  ]
+}

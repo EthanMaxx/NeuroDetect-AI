@@ -1,0 +1,23 @@
+Title: NeuroDetect-AI — Transparent, Multimodal Risk Screening
+
+Hook (0:10)
+Neurodegenerative diseases are often diagnosed late. We built a research prototype that screens risk from everyday signals: language and brain MRI — with transparent explanations.
+
+What it does (0:40)
+- Text: Paste a transcript. We clean and tokenize it, run DistilBERT, and visualize attention and Integrated Gradients over tokens.
+- MRI: Upload a NIfTI. We standardize, extract 2.5D slice stacks, classify with a lightweight CNN, and overlay Grad-CAM.
+- Context: A Wokwi/Arduino simulator streams heart rate, temperature, and reaction-time for demo context.
+- Output: Risk score, probabilities, explanation overlays, and a downloadable report (HTML/JSON/PDF).
+
+Why it matters (1:10)
+- Transparent outputs help clinicians understand model behavior.
+- Modular pipelines separate training from inference for reproducibility.
+- Runs on CPU for text; MRI supports CPU demo and GPU acceleration when available.
+
+How it’s built (1:40)
+- Streamlit UI, Hugging Face Transformers for text, MONAI/PyTorch for MRI.
+- Explainability via Captum IG and Grad-CAM.
+- Deployed on Hugging Face Spaces; Dockerfile for reproducibility.
+
+Call to action (1:55)
+Try the Space, explore the explanations, and collaborate with us on datasets, calibration, and prospective validation.

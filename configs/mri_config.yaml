@@ -1,0 +1,2 @@
+model_dir: models_registry/mri/NeuroDetectMRI-v1
+num_stacks: 3

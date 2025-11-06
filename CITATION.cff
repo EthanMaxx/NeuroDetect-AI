@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use NeuroDetect-AI, please cite this work."
+title: "NeuroDetect-AI: Multimodal Explainable Dementia Screening"
+version: 1.0.0
+authors:
+  - family-names: Mrityunjay
+    affiliation: Acharya Narendra Dev College, University of Delhi
+release-date: 2025-11-06
+repository-code: https://huggingface.co/spaces/<your_space_name>
+license: MIT

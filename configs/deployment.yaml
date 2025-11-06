@@ -1,0 +1,10 @@
+text:
+  model_dir: models_registry/text/NeuroDetectText-v1
+  max_length: 256
+mri:
+  model_dir: models_registry/mri/NeuroDetectMRI-v1
+  num_stacks: 3
+inference:
+  device: cpu
+  gradcam_steps: 1
+  timeout_sec: 60

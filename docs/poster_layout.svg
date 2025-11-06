@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+	<rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
+	<!-- Header -->
+	<rect x="0" y="0" width="1920" height="140" fill="#e6f2ff"/>
+	<text x="60" y="90" font-family="Arial, Helvetica, sans-serif" font-size="42" fill="#000000">NeuroDetect-AI: Multimodal Explainable Dementia Screening</text>
+	<text x="60" y="125" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#000000">Mrityunjay — Acharya Narendra Dev College, University of Delhi</text>
+
+	<!-- Columns -->
+	<!-- Left column: Problem + Method -->
+	<text x="60" y="190" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#000000">Problem</text>
+	<rect x="60" y="205" width="540" height="180" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+	<text x="80" y="240" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#000000">
+		<tspan x="80" dy="0">Early dementia detection remains challenging in low-resource settings</tspan>
+		<tspan x="80" dy="28">due to subtle prodromal signals, limited labels, and heterogeneous</tspan>
+		<tspan x="80" dy="28">data across language, imaging, and vitals.</tspan>
+	</text>
+
+	<text x="60" y="420" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#000000">Method</text>
+	<rect x="60" y="435" width="540" height="360" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+	<text x="80" y="470" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#000000">
+		<tspan x="80" dy="0">Text: DistilBERT classifier (attention + Integrated Gradients)</tspan>
+		<tspan x="80" dy="28">MRI: 2.5D MONAI-style CNN with Grad-CAM on slice stacks</tspan>
+		<tspan x="80" dy="28">Vitals: Wokwi/Arduino HR, Temp, Reaction Time streaming</tspan>
+		<tspan x="80" dy="28">UI: Streamlit app with uploads, visualizations, and reports</tspan>
+		<tspan x="80" dy="28">Pipelines: modular training vs. inference; CPU-first defaults</tspan>
+	</text>
+
+	<!-- Middle column: Results (placeholders) -->
+	<text x="720" y="190" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#000000">Results (Placeholders)</text>
+	<rect x="720" y="205" width="520" height="220" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+	<text x="740" y="235" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#000000">Token heatmap (attention/IG)</text>
+	<rect x="740" y="255" width="480" height="150" fill="#f8f8f8" stroke="#cccccc" stroke-width="1"/>
+
+	<rect x="720" y="445" width="520" height="220" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+	<text x="740" y="475" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#000000">MRI Grad-CAM overlay</text>
+	<rect x="740" y="495" width="480" height="150" fill="#f8f8f8" stroke="#cccccc" stroke-width="1"/>
+
+	<rect x="720" y="685" width="520" height="110" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+	<text x="740" y="715" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#000000">Sample risk visualization</text>
+	<rect x="740" y="735" width="480" height="40" fill="#f8f8f8" stroke="#cccccc" stroke-width="1"/>
+
+	<!-- Right column: Deployment + Future Work -->
+	<text x="1280" y="190" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#000000">Deployment</text>
+	<rect x="1280" y="205" width="580" height="200" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+	<text x="1300" y="240" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#000000">
+		<tspan x="1300" dy="0">Streamlit UI on Hugging Face Spaces (CPU-friendly).</tspan>
+		<tspan x="1300" dy="28">Dockerfile for reproducibility.</tspan>
+		<tspan x="1300" dy="28">Reports: HTML/JSON/PDF with vitals summary.</tspan>
+	</text>
+
+	<text x="1280" y="440" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#000000">Future Work</text>
+	<rect x="1280" y="455" width="580" height="220" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+	<text x="1300" y="490" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#000000">
+		<tspan x="1300" dy="0">Multimodal fusion (text + MRI + vitals)</tspan>
+		<tspan x="1300" dy="28">Model calibration & uncertainty</tspan>
+		<tspan x="1300" dy="28">Bias/fairness analysis</tspan>
+		<tspan x="1300" dy="28">Federated & privacy-preserving learning</tspan>
+	</text>
+
+	<!-- Footer -->
+	<rect x="0" y="1000" width="1920" height="80" fill="#e6f2ff"/>
+	<text x="60" y="1046" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#000000">License: MIT · Contact: your-email@example.com · Demo QR/URL placeholder</text>
+</svg>
